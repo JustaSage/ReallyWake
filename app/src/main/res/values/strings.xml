@@ -1,0 +1,324 @@
+<resources>
+    <string name="app_name">ReallyWake</string>
+
+    <!-- Test entry point -->
+    <string name="test_alarm_title">Test alarm</string>
+    <string name="test_alarm_button">Schedule test alarm in 5 s</string>
+    <string name="test_alarm_scheduled">Alarm scheduled — lock the screen now</string>
+    <string name="test_alarm_permission_required">Exact-alarm permission is required</string>
+    <string name="test_alarm_grant_permission">Open settings to grant permission</string>
+
+    <!-- Alarm list -->
+    <string name="alarm_list_title">Alarms</string>
+    <string name="alarm_list_empty">No alarms yet — tap + to add one</string>
+    <string name="alarm_list_add">Add alarm</string>
+    <string name="alarm_list_test_now">Ring now (5 s)</string>
+    <string name="alarm_time_format">%1$02d:%2$02d</string>
+    <string name="alarm_label_default">Alarm</string>
+    <string name="alarm_days_one_shot">One-shot</string>
+    <string name="alarm_days_every_day">Every day</string>
+    <string name="alarm_days_weekdays">Weekdays</string>
+    <string name="alarm_days_weekends">Weekends</string>
+
+    <!-- Day-of-week short labels -->
+    <string name="day_short_sun">Sun</string>
+    <string name="day_short_mon">Mon</string>
+    <string name="day_short_tue">Tue</string>
+    <string name="day_short_wed">Wed</string>
+    <string name="day_short_thu">Thu</string>
+    <string name="day_short_fri">Fri</string>
+    <string name="day_short_sat">Sat</string>
+
+    <!-- Alarm editor -->
+    <string name="editor_title_new">New alarm</string>
+    <string name="editor_title_edit">Edit alarm</string>
+    <string name="editor_label_field">Label</string>
+    <string name="editor_section_time">Time</string>
+    <string name="editor_section_days">Repeat</string>
+    <string name="editor_section_rule">Wake-up rule</string>
+    <string name="editor_save">Save</string>
+    <string name="editor_delete">Delete</string>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_one_shot_hint">No days selected — alarm fires once</string>
+
+    <!-- Ringing screen -->
+    <string name="ringing_title">Wake up</string>
+    <string name="ringing_suspend">Suspend</string>
+    <string name="ringing_suspend_hint">Slide to suspend</string>
+    <string name="ringing_dismiss">Dismiss</string>
+    <string name="ringing_snooze">Snooze %1$d min</string>
+    <string name="ringing_slide_to_suspend">Slide to suspend the alarm</string>
+    <string name="ringing_complete_to_suspend">Complete the suspend rule first</string>
+
+    <!-- CAPTCHA condition -->
+    <string name="captcha_title">Type the code</string>
+    <string name="captcha_hint">Capital letters, numbers — case-insensitive</string>
+    <string name="captcha_field_label">Code</string>
+    <string name="captcha_submit">Submit</string>
+    <string name="captcha_wrong">Wrong — try the new code</string>
+
+    <!-- Slide gesture condition -->
+    <string name="slide_label">Slide to confirm</string>
+    <string name="slide_done">Confirmed</string>
+
+    <!-- Trigger mode -->
+    <string name="editor_section_trigger_mode">Trigger source</string>
+    <string name="trigger_mode_time">Wall-clock time</string>
+    <string name="trigger_mode_calendar">Before calendar event</string>
+    <string name="trigger_mode_countdown">Countdown</string>
+    <string name="countdown_minutes_label">Ring in %1$d min</string>
+    <string name="countdown_section_title">Countdown</string>
+    <string name="calendar_gate_enable">Only fire on days with a matching event</string>
+    <string name="calendar_gate_keyword">Event title contains (empty = any)</string>
+    <string name="calendar_gate_section_title">Calendar gate</string>
+    <string name="alarm_row_countdown_label">Countdown · %1$s</string>
+    <string name="alarm_row_gate_suffix"> · Calendar-gated</string>
+    <string name="calendar_keyword">Title contains (empty = any)</string>
+    <string name="calendar_lead_minutes">Fire %1$d min before event</string>
+    <string name="calendar_scan_days">Scan %1$d days ahead</string>
+    <string name="calendar_no_permission">Grant READ_CALENDAR for this mode</string>
+    <string name="calendar_grant">Grant calendar access</string>
+    <string name="calendar_no_match">No matching event in scan window</string>
+    <string name="alarm_row_calendar_label">Calendar · %1$s</string>
+    <string name="alarm_row_calendar_unset">Calendar (no upcoming match)</string>
+
+    <!-- Schedule extensions -->
+    <string name="editor_section_week_parity">Week parity</string>
+    <string name="week_parity_all">Every week</string>
+    <string name="week_parity_odd">Odd weeks (大周)</string>
+    <string name="week_parity_even">Even weeks (小周)</string>
+    <string name="week_parity_now_odd">This week is 大周 (ISO week %1$d, odd)</string>
+    <string name="week_parity_now_even">This week is 小周 (ISO week %1$d, even)</string>
+
+    <!-- Countdown -->
+    <string name="alarm_countdown_off">Off</string>
+    <string name="alarm_countdown_none">No upcoming fire</string>
+    <string name="alarm_countdown_dhm">Rings in %1$dd %2$dh %3$dm</string>
+    <string name="alarm_countdown_hm">Rings in %1$dh %2$dm</string>
+    <string name="alarm_countdown_m">Rings in %1$dm</string>
+    <string name="alarm_countdown_soon">Rings any moment</string>
+    <string name="editor_section_holiday">China holidays</string>
+    <string name="holiday_policy_ignore">Ignore</string>
+    <string name="holiday_policy_skip">Skip on statutory holiday</string>
+    <string name="holiday_policy_only">Only on statutory holiday</string>
+    <string name="holiday_policy_legal_workdays">Use legal workday calendar (含调休)</string>
+    <string name="holiday_region_label">Region</string>
+    <string name="holiday_region_cn">Mainland China</string>
+    <string name="holiday_region_hk">Hong Kong</string>
+    <string name="holiday_region_tw">Taiwan</string>
+
+    <!-- Editor sections -->
+    <string name="editor_section_suspend_rule">Suspend rule (RINGING → SUSPENDED)</string>
+    <string name="editor_section_dismiss_rule">Dismiss rule (SUSPENDED → DISMISSED)</string>
+    <string name="editor_section_snooze">Snooze</string>
+    <string name="editor_snooze_minutes">%1$d min</string>
+    <string name="editor_use_template">Use template</string>
+    <string name="editor_add_rule">Add rule</string>
+
+    <!-- Templates -->
+    <string name="template_picker_title">Pick a template</string>
+    <string name="template_lite_name">Wake-up Lite</string>
+    <string name="template_lite_desc">Slide to suspend, tap-counter to dismiss</string>
+    <string name="template_normal_name">Wake-up Normal</string>
+    <string name="template_normal_desc">Slide to suspend, tap + math to dismiss</string>
+    <string name="template_hard_name">Cold-shower mode</string>
+    <string name="template_hard_desc">Slide to suspend, math + CAPTCHA to dismiss</string>
+
+    <!-- Reliability dashboard -->
+    <string name="reliability_title">Reliability</string>
+    <string name="reliability_intro">Live status of the layers that keep your alarm ringing. Green = active. Tap red rows to fix.</string>
+    <string name="reliability_refresh">Refresh</string>
+    <string name="reliability_layer_alarmclock">setAlarmClock exemption</string>
+    <string name="reliability_layer_alarmclock_desc">Strongest doze + standby exemption. Always on.</string>
+    <string name="reliability_layer_exact">Exact-alarm permission</string>
+    <string name="reliability_layer_exact_desc">Lets the alarm fire to the minute under doze.</string>
+    <string name="reliability_layer_notif">Notification channel</string>
+    <string name="reliability_layer_notif_desc">Required for the lock-screen alarm UI.</string>
+    <string name="reliability_layer_battery">Battery optimisation</string>
+    <string name="reliability_layer_battery_desc">Excludes ReallyWake from the OS background-kill list.</string>
+    <string name="reliability_layer_boot">Boot recovery</string>
+    <string name="reliability_layer_boot_desc">Re-arms alarms after restart, package update, time-zone change.</string>
+    <string name="reliability_layer_fullscreen">Full-screen alarm</string>
+    <string name="reliability_layer_fullscreen_desc">Bypasses the lock-screen via fullScreenIntent.</string>
+    <string name="reliability_layer_oem">OEM auto-start</string>
+    <string name="reliability_layer_oem_desc">Your OEM may be killing background apps; whitelist ReallyWake.</string>
+    <string name="reliability_link">Reliability dashboard</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">A few permissions for reliable alarms</string>
+    <string name="onboarding_intro">ReallyWake fires alarms even on silent and on a locked screen — but Android needs explicit permissions to do that. Tap each row.</string>
+    <string name="onboarding_notif_title">Show alarm notifications</string>
+    <string name="onboarding_notif_desc">Required to surface the alarm screen on the lock-screen.</string>
+    <string name="onboarding_exact_title">Exact alarms</string>
+    <string name="onboarding_exact_desc">Allows the alarm to fire at the exact minute, regardless of doze.</string>
+    <string name="onboarding_battery_title">Skip battery optimisation</string>
+    <string name="onboarding_battery_desc">Some OEMs aggressively kill background apps. This excludes ReallyWake.</string>
+    <string name="onboarding_oem_title">OEM auto-start (Xiaomi / Oppo / Huawei…)</string>
+    <string name="onboarding_oem_desc">If your phone is from one of those brands, open the system "Auto-start" page and enable ReallyWake. Otherwise this row can be ignored.</string>
+    <string name="onboarding_action_grant">Grant</string>
+    <string name="onboarding_action_open_settings">Open settings</string>
+    <string name="onboarding_action_done">Done</string>
+    <string name="onboarding_finish">All set</string>
+
+    <!-- Suspended screen -->
+    <string name="suspended_title">Complete the tasks</string>
+    <string name="suspended_countdown">Resuming in %1$d s</string>
+    <string name="suspended_dismiss">Dismiss now</string>
+    <string name="suspended_resume_now">Resume ringing</string>
+    <string name="suspended_timeout">Time up — alarm will resume</string>
+    <string name="suspended_all_satisfied">All tasks complete!</string>
+
+    <!-- Rule tree status -->
+    <string name="rule_status_pending">Pending</string>
+    <string name="rule_status_satisfied">Done</string>
+    <string name="rule_status_failed">Failed: %1$s</string>
+    <string name="rule_op_and">ALL of</string>
+    <string name="rule_op_or">ANY of</string>
+    <string name="rule_op_not">NOT</string>
+
+    <!-- Condition picker -->
+    <string name="picker_title">Add a wake-up task</string>
+
+    <!-- Leaf labels for editor previews -->
+    <string name="leaf_title_slide">Slide to confirm</string>
+    <string name="leaf_title_tap">Tap counter</string>
+    <string name="leaf_title_math">Math problem</string>
+    <string name="leaf_title_captcha">CAPTCHA</string>
+    <string name="leaf_subtitle_slide">Single slide gesture</string>
+    <string name="leaf_subtitle_tap">%1$d taps</string>
+    <string name="leaf_subtitle_math_easy">Easy (1-digit × 1-digit)</string>
+    <string name="leaf_subtitle_math_normal">Normal (2-digit × 1-digit)</string>
+    <string name="leaf_subtitle_math_hard">Hard (2-digit × 2-digit)</string>
+    <string name="leaf_subtitle_captcha">%1$d-character challenge</string>
+    <string name="leaf_title_qr">QR code</string>
+    <string name="leaf_subtitle_qr">Scan: %1$s</string>
+    <string name="leaf_title_nfc">NFC tag</string>
+    <string name="leaf_subtitle_nfc_any">Tap any NFC tag</string>
+    <string name="leaf_subtitle_nfc_specific">UID: %1$s</string>
+    <string name="leaf_title_wifi">Wi-Fi network</string>
+    <string name="leaf_subtitle_wifi_any">Any connected Wi-Fi</string>
+    <string name="leaf_subtitle_wifi_bssid">BSSID: %1$s</string>
+    <string name="leaf_subtitle_wifi_ssid">SSID: %1$s</string>
+    <string name="leaf_title_bt">Bluetooth</string>
+    <string name="leaf_subtitle_bt_any">Any nearby BLE device</string>
+    <string name="leaf_subtitle_bt_specific">MAC: %1$s</string>
+    <string name="leaf_title_geofence">Geofence</string>
+    <string name="leaf_subtitle_geofence_unset">Tap to set on map</string>
+    <string name="leaf_subtitle_geofence_enter">Reach %1$.4f, %2$.4f within %3$.0fm</string>
+    <string name="leaf_subtitle_geofence_leave">Leave %1$.4f, %2$.4f beyond %3$.0fm</string>
+
+    <!-- Geofence map picker -->
+    <string name="geofence_picker_title">Pick location</string>
+    <string name="geofence_use_my_location">Use my location</string>
+    <string name="geofence_lat">Latitude</string>
+    <string name="geofence_lng">Longitude</string>
+    <string name="geofence_radius_label">Radius: %1$d m</string>
+    <string name="geofence_must_enter">Reach</string>
+    <string name="geofence_must_leave">Leave</string>
+    <string name="geofence_card_title">Walk to a place</string>
+    <string name="geofence_card_no_permission">Geofence needs ACCESS_FINE_LOCATION</string>
+    <string name="geofence_edit_on_map">Edit on map</string>
+
+    <!-- Suspended cards: NFC / Wi-Fi / Bluetooth -->
+    <string name="nfc_card_title">Tap an NFC tag</string>
+    <string name="nfc_card_target_any">Any tag works</string>
+    <string name="nfc_card_target_specific">Required UID: %1$s</string>
+    <string name="nfc_card_unsupported">This device has no NFC reader</string>
+    <string name="nfc_card_wrong">Wrong tag — try the configured one</string>
+
+    <string name="wifi_card_title">Connect to Wi-Fi</string>
+    <string name="wifi_card_target_any">Any connected Wi-Fi</string>
+    <string name="wifi_card_target_bssid">Connect to BSSID %1$s</string>
+    <string name="wifi_card_target_ssid">Connect to \"%1$s\"</string>
+    <string name="wifi_card_no_permission">Wi-Fi info needs ACCESS_FINE_LOCATION</string>
+
+    <string name="bt_card_title">Bring the Bluetooth device close</string>
+    <string name="bt_card_target_any">Any nearby BLE device</string>
+    <string name="bt_card_target_mac">Required MAC: %1$s</string>
+    <string name="bt_card_no_permission">Bluetooth scan needs BLUETOOTH_SCAN</string>
+    <string name="bt_card_off">Bluetooth is turned off</string>
+
+    <!-- QR scanner -->
+    <string name="qr_card_title">Scan QR code</string>
+    <string name="qr_card_action">Open scanner</string>
+    <string name="qr_wrong">Wrong code — try again</string>
+    <string name="qr_camera_denied">Camera permission denied</string>
+    <string name="qr_card_target">Looking for: %1$s</string>
+
+    <!-- Tap counter condition -->
+    <string name="tap_counter_title">Tap the button</string>
+    <string name="tap_counter_progress">%1$d / %2$d</string>
+    <string name="tap_counter_button">Tap (%1$d left)</string>
+    <string name="tap_counter_done">Done</string>
+
+    <!-- Shake condition status -->
+    <string name="shake_title">Shake your phone</string>
+    <string name="shake_subtitle">≥ %1$.0f m/s² for %2$.1f s</string>
+    <string name="leaf_title_shake">Shake</string>
+    <string name="leaf_subtitle_shake">%1$.0f m/s² · %2$.1f s</string>
+    <string name="leaf_title_gyro">Balance ball</string>
+    <string name="leaf_subtitle_gyro">Hold %1$.1f s</string>
+    <string name="leaf_title_screen_on">Keep screen on</string>
+    <string name="leaf_subtitle_screen_on">For %1$.1f s</string>
+
+    <!-- Biometric leaf -->
+    <string name="leaf_title_biometric">Biometric / PIN</string>
+    <string name="leaf_subtitle_biometric_strong">Biometric only</string>
+    <string name="leaf_subtitle_biometric_credential">Biometric or device PIN</string>
+    <string name="biometric_card_title">Authenticate to dismiss</string>
+    <string name="biometric_card_subtitle">Tap to verify with biometric or PIN</string>
+    <string name="biometric_card_action">Authenticate</string>
+    <string name="biometric_prompt_title">Wake-up authentication</string>
+    <string name="biometric_prompt_subtitle">Confirm it\'s really you</string>
+    <string name="biometric_unavailable">Biometric / device-credential unavailable on this device</string>
+
+    <!-- Smart device-active leaf -->
+    <string name="leaf_title_smart_active">Smart wake check</string>
+    <string name="leaf_subtitle_smart_active">%1$d-min background check</string>
+    <string name="smart_active_card_title">Smart wake check</string>
+    <string name="smart_active_card_intro">Tap Start, the alarm will hide for %1$d min and silently watch your steps, location movement, screen use and motion. Pass enough signals and the alarm dismisses.</string>
+    <string name="smart_active_start">Start</string>
+    <string name="smart_active_stopped">Restart check</string>
+    <string name="smart_active_remaining">%1$d s remaining</string>
+    <string name="smart_active_signal_steps">Steps %1$d / %2$d</string>
+    <string name="smart_active_signal_movement">Movement %1$dm / %2$dm</string>
+    <string name="smart_active_signal_screen">Screen-on %1$ds / %2$ds</string>
+    <string name="smart_active_signal_motion">Motion events %1$d / %2$d</string>
+    <string name="smart_active_grant_perms">Grant required permissions</string>
+    <string name="smart_active_perm_hint">Some signals require permissions; missing permissions just contribute zero.</string>
+    <string name="leaf_editor_smart_duration">Detection window: %1$d min</string>
+    <string name="leaf_editor_smart_passing">Need %1$d / 4 signals to pass</string>
+
+    <!-- Leaf parameter editor -->
+    <string name="leaf_editor_title">Edit task</string>
+    <string name="leaf_editor_no_params">This task has no adjustable parameters</string>
+    <string name="leaf_editor_tap_count">Tap count: %1$d</string>
+    <string name="leaf_editor_shake_threshold">Threshold: %1$.0f m/s²</string>
+    <string name="leaf_editor_shake_duration">Duration: %1$.1f s</string>
+    <string name="leaf_editor_gyro_hold">Hold: %1$.1f s</string>
+    <string name="leaf_editor_gyro_width">Zone width: %1$.2f</string>
+    <string name="leaf_editor_screen_on_duration">Duration: %1$.0f s</string>
+    <string name="leaf_editor_captcha_length">Length: %1$d chars</string>
+    <string name="leaf_editor_qr_payload">Expected payload</string>
+    <string name="leaf_editor_nfc_uid">Tag UID (hex, lowercase)</string>
+    <string name="leaf_editor_wifi_ssid">SSID</string>
+    <string name="leaf_editor_wifi_bssid">BSSID (aa:bb:cc:dd:ee:ff)</string>
+    <string name="leaf_editor_bt_mac">MAC address</string>
+    <string name="leaf_editor_biometric_allow_pin">Allow device PIN fallback</string>
+
+    <!-- Math problem condition -->
+    <string name="math_title">Solve the equation</string>
+    <string name="math_question">%1$d × %2$d = ?</string>
+    <string name="math_answer_label">Your answer</string>
+    <string name="math_submit">Submit</string>
+    <string name="math_wrong">Wrong — try again</string>
+    <string name="math_difficulty_easy">Easy</string>
+    <string name="math_difficulty_normal">Normal</string>
+    <string name="math_difficulty_hard">Hard</string>
+
+    <!-- Notification channel + content -->
+    <string name="notif_channel_alarm_name">Alarm</string>
+    <string name="notif_channel_alarm_description">Plays the alarm sound and shows the wake-up screen.</string>
+    <string name="notif_alarm_title">ReallyWake alarm</string>
+    <string name="notif_alarm_text">Tap to open the wake-up screen.</string>
+</resources>

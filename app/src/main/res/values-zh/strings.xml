@@ -1,0 +1,296 @@
+<resources>
+    <string name="app_name">ReallyWake</string>
+
+    <string name="test_alarm_title">测试闹钟</string>
+    <string name="test_alarm_button">5 秒后触发测试闹钟</string>
+    <string name="test_alarm_scheduled">闹钟已设置，请立即锁屏</string>
+    <string name="test_alarm_permission_required">需要精确闹钟权限</string>
+    <string name="test_alarm_grant_permission">前往设置授予权限</string>
+
+    <string name="alarm_list_title">闹钟</string>
+    <string name="alarm_list_empty">还没有闹钟，点击 + 添加</string>
+    <string name="alarm_list_add">添加闹钟</string>
+    <string name="alarm_list_test_now">立即响铃（5 秒后）</string>
+    <string name="alarm_time_format">%1$02d:%2$02d</string>
+    <string name="alarm_label_default">闹钟</string>
+    <string name="alarm_days_one_shot">单次</string>
+    <string name="alarm_days_every_day">每天</string>
+    <string name="alarm_days_weekdays">工作日</string>
+    <string name="alarm_days_weekends">周末</string>
+
+    <string name="day_short_sun">日</string>
+    <string name="day_short_mon">一</string>
+    <string name="day_short_tue">二</string>
+    <string name="day_short_wed">三</string>
+    <string name="day_short_thu">四</string>
+    <string name="day_short_fri">五</string>
+    <string name="day_short_sat">六</string>
+
+    <string name="editor_title_new">新建闹钟</string>
+    <string name="editor_title_edit">编辑闹钟</string>
+    <string name="editor_label_field">标签</string>
+    <string name="editor_section_time">时间</string>
+    <string name="editor_section_days">重复</string>
+    <string name="editor_section_rule">起床规则</string>
+    <string name="editor_save">保存</string>
+    <string name="editor_delete">删除</string>
+    <string name="editor_cancel">取消</string>
+    <string name="editor_one_shot_hint">未选择重复日，闹钟仅触发一次</string>
+
+    <string name="ringing_title">起床</string>
+    <string name="ringing_suspend">挂起</string>
+    <string name="ringing_suspend_hint">滑动以挂起</string>
+    <string name="ringing_dismiss">关闭</string>
+    <string name="ringing_snooze">小睡 %1$d 分钟</string>
+    <string name="ringing_slide_to_suspend">滑动以挂起闹钟</string>
+    <string name="ringing_complete_to_suspend">先完成挂起条件</string>
+
+    <string name="captcha_title">输入验证码</string>
+    <string name="captcha_hint">大写字母、数字均可，不区分大小写</string>
+    <string name="captcha_field_label">验证码</string>
+    <string name="captcha_submit">提交</string>
+    <string name="captcha_wrong">输错了，已生成新验证码</string>
+
+    <string name="slide_label">滑动确认</string>
+    <string name="slide_done">已确认</string>
+
+    <string name="editor_section_trigger_mode">触发源</string>
+    <string name="trigger_mode_time">按时间</string>
+    <string name="trigger_mode_calendar">日程前提醒</string>
+    <string name="trigger_mode_countdown">倒计时</string>
+    <string name="countdown_minutes_label">%1$d 分钟后响起</string>
+    <string name="countdown_section_title">倒计时</string>
+    <string name="calendar_gate_enable">仅在当天日历有匹配日程时响起</string>
+    <string name="calendar_gate_keyword">日程标题包含（留空 = 任意）</string>
+    <string name="calendar_gate_section_title">日程门控</string>
+    <string name="alarm_row_countdown_label">倒计时 · %1$s</string>
+    <string name="alarm_row_gate_suffix"> · 日程门控</string>
+    <string name="calendar_keyword">标题包含（留空 = 任意）</string>
+    <string name="calendar_lead_minutes">日程开始前 %1$d 分钟响起</string>
+    <string name="calendar_scan_days">扫描未来 %1$d 天</string>
+    <string name="calendar_no_permission">需要授予 READ_CALENDAR 权限</string>
+    <string name="calendar_grant">授予日历权限</string>
+    <string name="calendar_no_match">扫描窗口内暂无匹配日程</string>
+    <string name="alarm_row_calendar_label">日程 · %1$s</string>
+    <string name="alarm_row_calendar_unset">日程（暂无匹配）</string>
+
+    <string name="editor_section_week_parity">大小周</string>
+    <string name="week_parity_all">每周</string>
+    <string name="week_parity_odd">单周（大周）</string>
+    <string name="week_parity_even">双周（小周）</string>
+    <string name="week_parity_now_odd">本周为大周（ISO 第 %1$d 周，单数）</string>
+    <string name="week_parity_now_even">本周为小周（ISO 第 %1$d 周，双数）</string>
+
+    <string name="alarm_countdown_off">已关闭</string>
+    <string name="alarm_countdown_none">暂无下次响铃</string>
+    <string name="alarm_countdown_dhm">还有 %1$d 天 %2$d 小时 %3$d 分</string>
+    <string name="alarm_countdown_hm">还有 %1$d 小时 %2$d 分</string>
+    <string name="alarm_countdown_m">还有 %1$d 分</string>
+    <string name="alarm_countdown_soon">即将响起</string>
+    <string name="editor_section_holiday">中国节假日</string>
+    <string name="holiday_policy_ignore">不考虑</string>
+    <string name="holiday_policy_skip">法定节假日跳过</string>
+    <string name="holiday_policy_only">仅法定节假日响起</string>
+    <string name="holiday_policy_legal_workdays">按法定工作日（含调休）</string>
+    <string name="holiday_region_label">地区</string>
+    <string name="holiday_region_cn">中国大陆</string>
+    <string name="holiday_region_hk">中国香港</string>
+    <string name="holiday_region_tw">中国台湾</string>
+
+    <string name="editor_section_suspend_rule">挂起规则（响铃 → 挂起）</string>
+    <string name="editor_section_dismiss_rule">关闭规则（挂起 → 关闭）</string>
+    <string name="editor_section_snooze">小睡</string>
+    <string name="editor_snooze_minutes">%1$d 分钟</string>
+    <string name="editor_use_template">使用模板</string>
+    <string name="editor_add_rule">添加规则</string>
+
+    <string name="template_picker_title">选择模板</string>
+    <string name="template_lite_name">轻松唤醒</string>
+    <string name="template_lite_desc">滑动挂起，点击 5 次关闭</string>
+    <string name="template_normal_name">普通唤醒</string>
+    <string name="template_normal_desc">滑动挂起，点击 + 算术关闭</string>
+    <string name="template_hard_name">冷水浇头模式</string>
+    <string name="template_hard_desc">滑动挂起，算术 + 验证码关闭</string>
+
+    <string name="reliability_title">可靠性</string>
+    <string name="reliability_intro">闹钟可靠性各层级的实时状态。绿色 = 已生效；红色项可点击修复。</string>
+    <string name="reliability_refresh">刷新</string>
+    <string name="reliability_layer_alarmclock">setAlarmClock 豁免</string>
+    <string name="reliability_layer_alarmclock_desc">系统给闹钟应用最强的 Doze 和休眠豁免，始终启用。</string>
+    <string name="reliability_layer_exact">精确闹钟权限</string>
+    <string name="reliability_layer_exact_desc">使闹钟能在 Doze 下分钟级精度响起。</string>
+    <string name="reliability_layer_notif">通知渠道</string>
+    <string name="reliability_layer_notif_desc">锁屏闹钟界面必需。</string>
+    <string name="reliability_layer_battery">省电优化</string>
+    <string name="reliability_layer_battery_desc">将 ReallyWake 排除在系统后台杀进程之外。</string>
+    <string name="reliability_layer_boot">开机恢复</string>
+    <string name="reliability_layer_boot_desc">重启、应用更新、时区变化后自动重新注册闹钟。</string>
+    <string name="reliability_layer_fullscreen">全屏闹钟</string>
+    <string name="reliability_layer_fullscreen_desc">通过 fullScreenIntent 绕过锁屏直接弹出。</string>
+    <string name="reliability_layer_oem">国产 ROM 自启动</string>
+    <string name="reliability_layer_oem_desc">部分国产 ROM 会激进地杀掉后台进程，请将本应用加入白名单。</string>
+    <string name="reliability_link">可靠性</string>
+
+    <string name="onboarding_title">为了可靠响铃，需要授予以下权限</string>
+    <string name="onboarding_intro">ReallyWake 必须在静音、锁屏的情况下也能响起，下面这些权限是 Android 强制要求的。</string>
+    <string name="onboarding_notif_title">允许通知</string>
+    <string name="onboarding_notif_desc">用于在锁屏上弹出闹钟界面。</string>
+    <string name="onboarding_exact_title">精确闹钟</string>
+    <string name="onboarding_exact_desc">使闹钟能在分钟级精度准时响起，不受 Doze 影响。</string>
+    <string name="onboarding_battery_title">跳过省电优化</string>
+    <string name="onboarding_battery_desc">部分国产 ROM 会激进地杀掉后台进程，需要将本应用排除。</string>
+    <string name="onboarding_oem_title">国产 ROM 自启动（小米 / Oppo / 华为…）</string>
+    <string name="onboarding_oem_desc">若你的手机属于上述品牌，请前往系统的「自启动」页面允许 ReallyWake；其他品牌可忽略此项。</string>
+    <string name="onboarding_action_grant">授权</string>
+    <string name="onboarding_action_open_settings">前往设置</string>
+    <string name="onboarding_action_done">已完成</string>
+    <string name="onboarding_finish">全部完成</string>
+
+    <string name="suspended_title">完成任务以关闭闹钟</string>
+    <string name="suspended_countdown">将在 %1$d 秒后恢复响铃</string>
+    <string name="suspended_dismiss">立即关闭</string>
+    <string name="suspended_resume_now">立刻恢复响铃</string>
+    <string name="suspended_timeout">超时，闹钟将恢复响铃</string>
+    <string name="suspended_all_satisfied">所有任务已完成！</string>
+
+    <string name="rule_status_pending">待完成</string>
+    <string name="rule_status_satisfied">已完成</string>
+    <string name="rule_status_failed">失败：%1$s</string>
+    <string name="rule_op_and">全部满足</string>
+    <string name="rule_op_or">任一满足</string>
+    <string name="rule_op_not">取反</string>
+
+    <string name="picker_title">添加起床任务</string>
+
+    <string name="leaf_title_slide">滑动确认</string>
+    <string name="leaf_title_tap">点击次数</string>
+    <string name="leaf_title_math">算术题</string>
+    <string name="leaf_title_captcha">验证码</string>
+    <string name="leaf_subtitle_slide">滑动一次</string>
+    <string name="leaf_subtitle_tap">点击 %1$d 次</string>
+    <string name="leaf_subtitle_math_easy">简单（一位 × 一位）</string>
+    <string name="leaf_subtitle_math_normal">普通（两位 × 一位）</string>
+    <string name="leaf_subtitle_math_hard">困难（两位 × 两位）</string>
+    <string name="leaf_subtitle_captcha">%1$d 个字符</string>
+    <string name="leaf_title_qr">二维码</string>
+    <string name="leaf_subtitle_qr">扫描内容：%1$s</string>
+    <string name="leaf_title_nfc">NFC 标签</string>
+    <string name="leaf_subtitle_nfc_any">读取任意 NFC 标签</string>
+    <string name="leaf_subtitle_nfc_specific">UID：%1$s</string>
+    <string name="leaf_title_wifi">Wi-Fi 网络</string>
+    <string name="leaf_subtitle_wifi_any">任意已连接 Wi-Fi</string>
+    <string name="leaf_subtitle_wifi_bssid">BSSID：%1$s</string>
+    <string name="leaf_subtitle_wifi_ssid">SSID：%1$s</string>
+    <string name="leaf_title_bt">蓝牙设备</string>
+    <string name="leaf_subtitle_bt_any">附近任意 BLE 设备</string>
+    <string name="leaf_subtitle_bt_specific">MAC：%1$s</string>
+    <string name="leaf_title_geofence">地理围栏</string>
+    <string name="leaf_subtitle_geofence_unset">点击在地图上设置</string>
+    <string name="leaf_subtitle_geofence_enter">到达 %1$.4f, %2$.4f 半径 %3$.0f 米</string>
+    <string name="leaf_subtitle_geofence_leave">离开 %1$.4f, %2$.4f 半径 %3$.0f 米</string>
+
+    <string name="geofence_picker_title">选择位置</string>
+    <string name="geofence_use_my_location">使用我的位置</string>
+    <string name="geofence_lat">纬度</string>
+    <string name="geofence_lng">经度</string>
+    <string name="geofence_radius_label">半径：%1$d 米</string>
+    <string name="geofence_must_enter">到达</string>
+    <string name="geofence_must_leave">离开</string>
+    <string name="geofence_card_title">前往指定位置</string>
+    <string name="geofence_card_no_permission">地理围栏需要精确位置权限</string>
+    <string name="geofence_edit_on_map">在地图上编辑</string>
+
+    <string name="nfc_card_title">触碰 NFC 标签</string>
+    <string name="nfc_card_target_any">任意 NFC 标签均可</string>
+    <string name="nfc_card_target_specific">需要的 UID：%1$s</string>
+    <string name="nfc_card_unsupported">本设备没有 NFC 读卡器</string>
+    <string name="nfc_card_wrong">UID 不匹配，请贴近配置的标签</string>
+
+    <string name="wifi_card_title">连接到 Wi-Fi</string>
+    <string name="wifi_card_target_any">任意已连接的 Wi-Fi</string>
+    <string name="wifi_card_target_bssid">连接到 BSSID %1$s</string>
+    <string name="wifi_card_target_ssid">连接到「%1$s」</string>
+    <string name="wifi_card_no_permission">读取 Wi-Fi 信息需要精确位置权限</string>
+
+    <string name="bt_card_title">将蓝牙设备靠近手机</string>
+    <string name="bt_card_target_any">附近任意 BLE 设备均可</string>
+    <string name="bt_card_target_mac">需要的 MAC：%1$s</string>
+    <string name="bt_card_no_permission">蓝牙扫描需要 BLUETOOTH_SCAN 权限</string>
+    <string name="bt_card_off">蓝牙未开启</string>
+
+    <string name="qr_card_title">扫描二维码</string>
+    <string name="qr_card_action">打开扫码器</string>
+    <string name="qr_wrong">扫描内容不匹配，请再试</string>
+    <string name="qr_camera_denied">未授予相机权限</string>
+    <string name="qr_card_target">需要扫描：%1$s</string>
+
+    <string name="tap_counter_title">点击按钮</string>
+    <string name="tap_counter_progress">%1$d / %2$d</string>
+    <string name="tap_counter_button">点击（还需 %1$d 次）</string>
+    <string name="tap_counter_done">已完成</string>
+
+    <string name="shake_title">摇晃手机</string>
+    <string name="shake_subtitle">≥ %1$.0f m/s² 持续 %2$.1f 秒</string>
+    <string name="leaf_title_shake">摇晃手机</string>
+    <string name="leaf_subtitle_shake">%1$.0f m/s² · 持续 %2$.1f 秒</string>
+    <string name="leaf_title_gyro">陀螺仪平衡</string>
+    <string name="leaf_subtitle_gyro">保持 %1$.1f 秒</string>
+    <string name="leaf_title_screen_on">保持屏幕亮起</string>
+    <string name="leaf_subtitle_screen_on">持续 %1$.1f 秒</string>
+
+    <string name="leaf_title_biometric">生物识别 / PIN</string>
+    <string name="leaf_subtitle_biometric_strong">仅生物识别</string>
+    <string name="leaf_subtitle_biometric_credential">生物识别或锁屏 PIN</string>
+    <string name="biometric_card_title">认证以关闭闹钟</string>
+    <string name="biometric_card_subtitle">点击使用生物识别或 PIN 认证</string>
+    <string name="biometric_card_action">立即认证</string>
+    <string name="biometric_prompt_title">起床认证</string>
+    <string name="biometric_prompt_subtitle">请验证身份</string>
+    <string name="biometric_unavailable">本设备暂不支持生物识别 / 锁屏认证</string>
+
+    <string name="leaf_title_smart_active">智能设备活跃</string>
+    <string name="leaf_subtitle_smart_active">后台检测 %1$d 分钟</string>
+    <string name="smart_active_card_title">智能设备活跃</string>
+    <string name="smart_active_card_intro">点击「开始」后界面隐藏 %1$d 分钟，闹钟在后台静默检测步数、定位移动、屏幕使用以及陀螺仪/加速度计动作。信号达标即自动关闭闹钟。</string>
+    <string name="smart_active_start">开始</string>
+    <string name="smart_active_stopped">重新检测</string>
+    <string name="smart_active_remaining">还有 %1$d 秒</string>
+    <string name="smart_active_signal_steps">步数 %1$d / %2$d</string>
+    <string name="smart_active_signal_movement">位移 %1$d 米 / %2$d 米</string>
+    <string name="smart_active_signal_screen">屏幕使用 %1$d 秒 / %2$d 秒</string>
+    <string name="smart_active_signal_motion">动作事件 %1$d / %2$d</string>
+    <string name="smart_active_grant_perms">授予所需权限</string>
+    <string name="smart_active_perm_hint">未授予的信号会按 0 计；至少需要其中部分通过阈值。</string>
+    <string name="leaf_editor_smart_duration">检测时长：%1$d 分钟</string>
+    <string name="leaf_editor_smart_passing">需要 %1$d / 4 信号达标</string>
+
+    <string name="leaf_editor_title">编辑任务</string>
+    <string name="leaf_editor_no_params">此任务无可调参数</string>
+    <string name="leaf_editor_tap_count">点击次数：%1$d</string>
+    <string name="leaf_editor_shake_threshold">力度阈值：%1$.0f m/s²</string>
+    <string name="leaf_editor_shake_duration">持续时间：%1$.1f 秒</string>
+    <string name="leaf_editor_gyro_hold">保持时间：%1$.1f 秒</string>
+    <string name="leaf_editor_gyro_width">区域宽度：%1$.2f</string>
+    <string name="leaf_editor_screen_on_duration">持续时间：%1$.0f 秒</string>
+    <string name="leaf_editor_captcha_length">字符数：%1$d</string>
+    <string name="leaf_editor_qr_payload">期望内容</string>
+    <string name="leaf_editor_nfc_uid">标签 UID（十六进制小写）</string>
+    <string name="leaf_editor_wifi_ssid">SSID</string>
+    <string name="leaf_editor_wifi_bssid">BSSID（aa:bb:cc:dd:ee:ff）</string>
+    <string name="leaf_editor_bt_mac">MAC 地址</string>
+    <string name="leaf_editor_biometric_allow_pin">允许 PIN 兜底</string>
+
+    <string name="math_title">解算式</string>
+    <string name="math_question">%1$d × %2$d = ?</string>
+    <string name="math_answer_label">输入答案</string>
+    <string name="math_submit">提交</string>
+    <string name="math_wrong">答错了，再试一次</string>
+    <string name="math_difficulty_easy">简单</string>
+    <string name="math_difficulty_normal">普通</string>
+    <string name="math_difficulty_hard">困难</string>
+
+    <string name="notif_channel_alarm_name">闹钟</string>
+    <string name="notif_channel_alarm_description">播放闹钟声音并显示起床界面。</string>
+    <string name="notif_alarm_title">ReallyWake 闹钟</string>
+    <string name="notif_alarm_text">点击打开起床界面。</string>
+</resources>
